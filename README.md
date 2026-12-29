@@ -1,7 +1,7 @@
 # RisingWorld MediaWiki Tool
 Kleines Tool für Wiki-Betreiber (und Wiki-Autoren) um Wikipedia-Tabellen mithilfe von "Rising World" Spiel-Daten zu generieren.
 
-Es ist ein kleines Werkzeug für Risin gWorld Wiki-Helfer. Du brauchst keine Admin-Rechte. <br>
+Es ist ein kleines Werkzeug für Rising World Wiki-Helfer. Du brauchst keine Admin-Rechte. <br>
 Es werden nur einzelne Wiki-Tabellen generieren und in TXT-Dateien gespeichert.
 
 Das Tool benutzt 2 Rising World Dateien: <br>
